@@ -1,0 +1,15 @@
+Apple iPhone17 99999.00
+Apple iPhone17e 72999.00
+Apple iPhone16 85999.00
+Apple iPhoneAir 122999.00
+Apple iPhone18Pro 137999.00
+Apple iPhone18ProMax 149999.00
+Samsung GalaxyS26 86999.00
+Samsung GalaxyS26Ultra 149999.00
+Samsung GalaxyA57 42999.00
+Samsung GalaxyA37 34999.00
+Samsung GalaxyZFlip8 132999.00
+Samsung GalaxyZFold8 200999.00
+Xiaomi RedmiNote17 27999.00
+Xiaomi RedmiNote17_5G 29999.00
+Xiaomi RedmiNote14Pro5G 25999.00
